@@ -1,6 +1,6 @@
 {
   "name": "jp.keijiro.lasp",
-  "version": "2.1.8",
+  "version": "2.1.9",
   "displayName": "LASP",
   "description": "Low-latency audio signal processing plugin for Unity",
   "unity": "6000.3",
@@ -12,5 +12,8 @@
   "changelogUrl": "https://github.com/keijiro/Lasp/blob/main/CHANGELOG.md",
   "documentationUrl": "https://github.com/keijiro/Lasp",
   "licensesUrl": "https://github.com/keijiro/Lasp/blob/main/LICENSE",
-  "license": "Unlicense"
+  "license": "Unlicense",
+  "_upm": {
+    "changelog": "- Raised the minimum Unity version to 6000.3 (Unity 6.3).<br>- Updated the libsoundio dependency to 1.0.7 and the Burst dependency to 1.8.0.<br>- Added `[Serializable]` to the property binder classes to fix warnings.<br>- Removed legacy code paths for Unity versions earlier than 2021.2.<br>- Added changelog, documentation, and license URLs to the package manifest.<br>- Added `CHANGELOG.md` to the package."
+  }
 }

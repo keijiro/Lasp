@@ -1,11 +1,10 @@
 # Changelog
 
-## [Unreleased]
+## [2.1.9] - 2026-12-03
 
 - Raised the minimum Unity version to 6000.3 (Unity 6.3).
 - Updated the libsoundio dependency to 1.0.7 and the Burst dependency to 1.8.0.
-- Added the `[Serializable]` attribute to the property binder classes to fix
-  warnings.
+- Added `[Serializable]` to the property binder classes to fix warnings.
 - Removed legacy code paths for Unity versions earlier than 2021.2.
 - Added changelog, documentation, and license URLs to the package manifest.
 - Added `CHANGELOG.md` to the package.

@@ -1,16 +1,16 @@
 {
-    "author": "Keijiro Takahashi",
-    "dependencies": {
-        "com.unity.burst": "1.8.0",
-        "jp.keijiro.libsoundio": "1.0.7"
-    },
-    "description": "Low-latency audio signal processing plugin for Unity",
-    "displayName": "LASP",
-    "keywords": [ "unity" ],
-    "license": "Unlicense",
-    "name": "jp.keijiro.lasp",
-    "repository": "github:keijiro/Lasp",
-    "unity": "2019.4",
-    "unityRelease": "0f1",
-    "version": "2.1.8"
+  "name": "jp.keijiro.lasp",
+  "version": "2.1.8",
+  "displayName": "LASP",
+  "description": "Low-latency audio signal processing plugin for Unity",
+  "unity": "6000.3",
+  "author": "Keijiro Takahashi",
+  "dependencies": {
+    "com.unity.burst": "1.8.0",
+    "jp.keijiro.libsoundio": "1.0.7"
+  },
+  "changelogUrl": "https://github.com/keijiro/Lasp/blob/main/CHANGELOG.md",
+  "documentationUrl": "https://github.com/keijiro/Lasp",
+  "licensesUrl": "https://github.com/keijiro/Lasp/blob/main/LICENSE",
+  "license": "Unlicense"
 }

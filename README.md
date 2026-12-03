@@ -36,7 +36,7 @@ extract and visualize the frequency spectrum of an audio input stream.
 
 ## System Requirements
 
-- Unity 2022.3 LTS or later
+- Unity 6.3 or later
 
 Currently, LASP supports only desktop platforms (Windows, macOS, and Linux).
 
